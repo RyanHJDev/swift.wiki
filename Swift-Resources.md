@@ -16,4 +16,4 @@
 
 
 ## Blogs:
-* https://github.com/RyanHJDev/swift.wiki.git
+* https://www.avanderlee.com/swift/
