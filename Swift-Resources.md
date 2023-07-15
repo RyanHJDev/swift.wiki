@@ -1,5 +1,9 @@
 # Resources:
 
+## Useful
+* https://www.hackingwithswift.com/guide/ios-swiftui/2/1/what-you-learned
+- Good summary for Views
+
 ## Hacking with Swift:
 * [100 Days of Swift UI](https://www.hackingwithswift.com/100/swiftui)
 * [SwiftUI by Example](https://www.hackingwithswift.com/quick-start/swiftui)
